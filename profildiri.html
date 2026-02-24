@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Profesional Zalfa Zahira - SIIO STMI Jakarta</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Zalfa Zahira",
+      "jobTitle": "Student & Aspiring Developer",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "STMI Jakarta"
+      },
+      "url": "https://www.instagram.com/zalhira_",
+      "description": "Mahasiswa SIIO di STMI Jakarta yang sedang mendalami dunia pengembangan web dan desain kreatif.",
+      "email": "zalfaz864@gmail.com"
+    }
+    </script>
+    <style>
+        :root {
+            --primary-pink: #fce4ec;
+            --accent-pink: #f06292;
+            --dark-pink: #880e4f;
+            --soft-white: #ffffff;
+            --gray-text: #555;
+            --shadow: 0 4px 15px rgba(240, 98, 146, 0.1);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: var(--gray-text);
+            background-color: var(--soft-white);
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        header {
+            background-color: var(--primary-pink);
+            border-bottom: 2px solid var(--accent-pink);
+            text-align: center; 
+            padding: 20px 0;
+            width: 100%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+            font-size: 2.2em;
+            color: var(--dark-pink);
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center; 
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark-pink);
+            font-weight: bold;
+            transition: color 0.3s;
+            font-size: 0.95em;
+        }
+
+        nav a:hover {
+            color: var(--accent-pink);
+        }
+
+        main {
+            width: 100%;
+            margin: 0;
+            padding: 0;
+        }
+
+        section {
+            padding: 60px 10%; 
+            box-sizing: border-box;
+        }
+
+        section:nth-child(even) {
+            background-color: #fff9fb;
+        }
+
+        h2, h3 {
+            color: var(--dark-pink);
+        }
+
+        .hero-img {
+            width: 100%;
+            max-width: 1200px;
+            aspect-ratio: 21 / 9;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(240, 98, 146, 0.2);
+            border: 4px solid var(--primary-pink);
+            background-color: #eee;
+            margin-bottom: 20px;
+        }
+
+        .content-wrapper {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .justify-text {
+            text-align: justify;
+            text-justify: inter-word;
+        }
+
+        .hobbies-gallery {
+            display: flex;
+            gap: 20px;
+            margin-top: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .hobby-card {
+            flex: 1;
+            min-width: 200px;
+            max-width: 300px;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s;
+            text-align: center;
+        }
+
+        .hobby-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .hobby-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-bottom: 3px solid var(--primary-pink);
+        }
+
+        .hobby-card p {
+            padding: 10px;
+            font-weight: bold;
+            color: var(--dark-pink);
+            margin: 0;
+        }
+
+        .activity-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff5f8;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+        }
+
+        .activity-form-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .activity-form-table td {
+            padding: 10px;
+            border: none;
+        }
+
+        select, input[type="date"], input[type="text"], textarea {
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid var(--accent-pink);
+            font-family: inherit;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        
+        .media-container {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .media-item {
+            flex: 1;
+            min-width: 280px;
+            max-width: 45%; 
+            background: var(--primary-pink);
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+
+        audio {
+            width: 100%;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        audio::-webkit-media-controls-panel {
+            background-color: var(--primary-pink);
+        }
+
+        .video-container {
+            display: flex;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .video-item {
+            flex: 1;
+            min-width: 300px;
+            max-width: 500px; /* Batasan lebar frame */
+            background: var(--primary-pink);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            box-sizing: border-box;
+        }
+
+        /* PERBAIKAN UKURAN VIDEO AGAR PAS DENGAN FRAME */
+        video {
+            width: 100%; /* Memenuhi lebar frame */
+            max-width: 100%; /* Mencegah meluber keluar */
+            height: auto;
+            aspect-ratio: 16 / 9; /* Rasio standar agar rapi */
+            object-fit: cover; /* Video mengisi seluruh kotak */
+            border-radius: 10px;
+            background: #000; /* Warna hitam jika video belum dimuat */
+            margin-top: 10px;
+            display: block;
+        }
+
+        table {
+            width: 100%;
+            max-width: 1000px;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: var(--soft-white);
+        }
+
+        table, th, td {
+            border: 1px solid var(--primary-pink);
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+        }
+
+        th {
+            background-color: var(--primary-pink);
+            color: var(--dark-pink);
+        }
+
+        .social-links {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: inline-block;
+            margin: 10px;
+            color: var(--accent-pink);
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid var(--accent-pink);
+            padding: 10px 25px;
+            border-radius: 30px;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background-color: var(--accent-pink);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .center-text { text-align: center; }
+
+        .main-btn {
+            background: var(--accent-pink);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+            display: block;
+            margin: 20px auto;
+            font-size: 1em;
+        }
+
+        .main-btn:hover {
+            background: var(--dark-pink);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(136, 14, 79, 0.3);
+        }
+
+        .status-message {
+            display: none;
+            text-align: center;
+            background-color: #f1f8e9;
+            color: #33691e;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 20px;
+            border: 2px solid #dcedc8;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        footer {
+            background-color: var(--primary-pink);
+            color: var(--dark-pink);
+            padding: 40px 20px;
+            text-align: center;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        @media (max-width: 768px) {
+            section { padding: 40px 5%; }
+            .hero-img { aspect-ratio: 16 / 9; }
+            nav ul { gap: 10px; }
+            .hobbies-gallery { flex-direction: column; align-items: center; }
+            .video-item { min-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Zalfa Zahira</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#activities">Activities</a></li>
+                <li><a href="#music">Music</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="center-text">
+           <img src="fotoeditprofil.jpeg" alt="Zalfa Zahira" class="hero-img" onerror="this.src='https://via.placeholder.com/1200x500?text=Zalfa+Zahira'">
+            <h2>Halo, Saya Zalfa Zahira</h2>
+            <p style="font-size: 1.2em;"><strong>Mahasiswa Sistem Informasi Industri Otomotif (SIIO) @ STMI Jakarta</strong></p>
+            <p><strong>NIM 1324089 | Kelas SA03</strong></p>
+            <div class="social-links">
+                <a href="mailto:zalfaz864@gmail.com">zalfaz864@gmail.com</a>
+                <a href="https://www.instagram.com/zalhira_" target="_blank">Instagram @zalhira_</a>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2 class="center-text">About Me</h2>
+            <div class="content-wrapper justify-text">
+                <p>
+                    Saat ini saya mahasiswa semester 4 yang sedang menempuh pendidikan di perguruan tinggi di STMI Jakarta. Banyak pengalaman seru dalam mengeksplorasi dunia digital dan saya sangat antusias dalam mempelajari kode untuk membangun pengalaman web yang menarik. 
+                    Bagi saya, <em>coding</em> adalah seni menerjemahkan logika menjadi visual yang bermakna. Hal ini merupakan perpaduan antara kreativitas visual dan pemahaman teknis yang menghasilkan solusi di masa depan.
+                </p>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2 class="center-text">Education</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tingkat</th>
+                        <th>Nama Sekolah / Kampus</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Perguruan Tinggi</td><td>STMI Jakarta</td></tr>
+                    <tr><td>SMA</td><td>SMA Negeri 7 Bogor</td></tr>
+                    <tr><td>SMP</td><td>SMP AT-Taufiq</td></tr>
+                    <tr><td>SD</td><td>SDN Bantarjati 9</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="skills">
+            <div class="content-wrapper">
+                <h2 class="center-text">Professional Skills</h2>
+                <ul>
+                    <li><strong>Creative Editing:</strong> Mahir menggunakan Canva dan Capcut untuk konten visual yang estetik.</li>
+                    <li><strong>Videography:</strong> Berpengalaman dalam pengambilan gambar video bertema <em>Gaming</em> dan <em>Product Showcase</em>.</li>
+                    <li><strong>Programming:</strong> Memahami dasar-dasar algoritma menggunakan Java dan struktur web dengan HTML.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="hobbies">
+            <div class="content-wrapper">
+                <h2 class="center-text">Hobbies & Interests</h2>
+                <div class="hobbies-gallery">
+                    <div class="hobby-card">
+                        <img src="https://www.fwd.co.id/images/v3/assets/blt0c90459332411c22/blte1ef6bfa6e126781/63d9c8b7ddb7a921030a7a30/suka-dengerin-musik-di-pagi-hari-ini-dia-manfaatnya_(2).webp" alt="Music">
+                        <p>Mendengarkan Music</p>
+                    </div>
+                    <div class="hobby-card">
+                        <img src="https://kalbaronline.com/storage/2024/09/Poster-drama-korea-terbaru-Fragile-yang-akan-tayang-September-2024.jpg" alt="K-Drama">
+                        <p>Menonton K-Drama</p>
+                    </div>
+                    <div class="hobby-card">
+                        <img src="https://storage.googleapis.com/storage-ajaib-prd-platform-wp-artifact/2021/05/Baca-Komik.jpg" alt="Komik">
+                        <p>Membaca Komik</p>
+                    </div>
+                </div>
+            </div> 
+        </section>
+
+        <section id="activities">
+            <h2 class="center-text">Activities</h2>
+            <div class="activity-container">
+                <form id="activity-form" onsubmit="handleActivitySubmit(event)">
+                    <table class="activity-form-table">
+                        <tr>
+                            <td style="width:30%"><b>Activities</b></td>
+                            <td>
+                                <select id="activity-select">
+                                    <option value="Belajar Coding HTML">Belajar Coding HTML</option>
+                                    <option value="Menyusun Laporan">Menyusun Laporan</option>
+                                    <option value="Desain Poster">Desain Poster</option>
+                                    <option value="Membuat Pancake">Membuat Pancake</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>Tanggal:</b></td>
+                            <td><input type="date" id="activity-date" required></td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td><button type="submit" class="main-btn" style="width: 100%;">Simpan</button></td>
+                        </tr>
+                    </table>
+                </form>
+                <div id="activity-success" class="status-message">
+                    <strong>Aktivitas Berhasil Tersimpan!</strong>
+                    <button onclick="resetActivityForm()" class="main-btn" style="padding: 8px 20px; font-size: 0.8em;">Tambah Lagi</button>
+                </div>
+            </div>
+        </section>
+                
+        <section id="music">
+            <h2 class="center-text">Muzik Kegemaran Saya</h2>
+            <div class="video-container">
+                <div class="video-item">
+                    <h3>Billie Eilish - lovely</h3>
+                    <video controls>
+                        <source src="lovely.mp4" type="video/mp4">
+                        Browser anda tidak mendukung video.
+                    </video>
+                </div>
+
+                <div class="video-item">
+                    <h3>ENHYPEN - Brought The Heat Back</h3>
+                    <video controls>
+                        <source src="broughttheheatback.mp4" type="video/mp4">
+                        Browser anda tidak mendukung video.
+                    </video>
+                </div>
+            </div>
+
+            <h3 class="center-text" style="margin-top: 50px;">Audio / MP3 Favorites</h3>
+            <div class="media-container">
+                <div class="media-item">
+                    <h4>Good Parts - LE SSERAFIM</h4>
+                    <audio controls><source src="goodparts.mp3" type="audio/mpeg"></audio>
+                </div>
+                <div class="media-item">
+                    <h4>STAY - BLACKPINK</h4>
+                    <audio controls><source src="stay.mp3" type="audio/mpeg"></audio>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="center-text">Contact Me</h2>
+            <div style="max-width: 600px; margin: 0 auto;">
+                <form id="contact-form" onsubmit="handleContactSubmit(event)">
+                    <div style="margin-bottom: 15px;">
+                        <input type="text" id="name" placeholder="Nama Anda" required style="width:100%; padding:10px; border-radius:10px; border:1px solid var(--accent-pink);">
+                    </div>
+                    <div style="margin-bottom: 15px;">
+                        <textarea id="msg" rows="4" placeholder="Pesan Anda..." required style="width:100%; padding:10px; border-radius:10px; border:1px solid var(--accent-pink);"></textarea>
+                    </div>
+                    <button type="submit" class="main-btn">Kirim Pesan</button>
+                </form>
+                <div id="contact-success" class="status-message">
+                    <strong>Pesan Terkirim!</strong> Terima Kasih Atas Pesan.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Zalfa Zahira - Mahasiswa SIIO STMI Jakarta - NIM 1324089</p>
+    </footer>
+
+    <script>
+        function handleContactSubmit(event) {
+            event.preventDefault(); 
+            document.getElementById('contact-form').style.display = 'none';
+            document.getElementById('contact-success').style.display = 'block';
+        }
+        function handleActivitySubmit(event) {
+            event.preventDefault();
+            document.getElementById('activity-form').style.display = 'none';
+            document.getElementById('activity-success').style.display = 'block';
+        }
+        function resetActivityForm() {
+            const form = document.getElementById('activity-form');
+            form.reset();
+            form.style.display = 'block';
+            document.getElementById('activity-success').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
